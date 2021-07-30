@@ -8,6 +8,8 @@ of different sources and/or formats.
 - JSON
 - INI (flat INI file like 'usual' windwos INI-Files supporting sections and entries)
 - XML
+- YAML (needs php extension 'yaml' installed)
+- NEON
 - directly from an Array (content may result from a DB query)
 
 In addition, the package offers the possibility of merging several configurations 
