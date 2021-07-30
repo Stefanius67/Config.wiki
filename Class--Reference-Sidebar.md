@@ -4,7 +4,6 @@
     * \SKien\Config
 
       * Classes
-        * [AbstractConfig](./Class-AbstractConfig)
         * [ArrayConfig](./Class-ArrayConfig)
         * [INIConfig](./Class-INIConfig)
         * [JSONConfig](./Class-JSONConfig)

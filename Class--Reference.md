@@ -7,7 +7,6 @@
 
 | Class | Description |
 |---    |---          |
-| [AbstractConfig](./Class-AbstractConfig) | Abstract base class for config components.|
 | [ArrayConfig](./Class-ArrayConfig) | Class for config component getting data directly from Array.|
 | [INIConfig](./Class-INIConfig) | Class for config component getting data from INI file.|
 | [JSONConfig](./Class-JSONConfig) | Class for config component getting data from JSON file.|
