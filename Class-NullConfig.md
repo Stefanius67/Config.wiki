@@ -6,7 +6,7 @@ Parent class:    **[\SKien\Config\AbstractConfig](./Class-AbstractConfig)*
 
 **Class for empty config.**
 
-This class implements  the <b>Null object Design Pattern</b>
+This class can be used to implement the <b>Null object Design Pattern</b>
 (https://designpatternsphp.readthedocs.io/en/latest/Behavioral/NullObject/README.html).
 
 All calls to getXXX() allways returns the passed default value.
@@ -29,7 +29,7 @@ an Configuration imlementing the ConfigInterface.
 | [getFloat](#getfloat) |Get the float value specified by path.|
 | [getInt](#getint) |Get the integer value specified by path.|
 | [getString](#getstring) |Get the string value specified by path.|
-| [getValue](#getvalue) |Allways retun the specified default value.|
+| [getValue](#getvalue) |Allways return the specified default value.|
 | [mergeWith](#mergewith) |Merge this instance with values from onather config.|
 | [setDateFormat](#setdateformat) |Set the format for date parameters.|
 | [setDateTimeFormat](#setdatetimeformat) |Set the format for datetime parameters.|
@@ -38,7 +38,7 @@ an Configuration imlementing the ConfigInterface.
 ## Methods
 
 ### getValue
-Allways retun the specified default value.
+Allways return the specified default value.
 
 ```php
 public NullConfig::getValue(string $strPath, mixed $default = null) : mixed
