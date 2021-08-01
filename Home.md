@@ -31,4 +31,4 @@ default configuration values and optional can have external configuration be pas
 
 See ConfigExample.php
 
-For the format of the configuration files see the seeral examples comming with this package.
+For the format of the configuration files see the several examples comming with this package.
