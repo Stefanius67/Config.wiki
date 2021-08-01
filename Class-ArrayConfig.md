@@ -16,7 +16,7 @@ Parent class:    **[\SKien\Config\AbstractConfig](./Class-AbstractConfig)*
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |The array containing comnfiguartion data can directly be passed to the constructor.|
+| [__construct](#__construct) |The array containing configuartion data can directly be passed to the constructor.|
 | [addConfig](#addconfig) |Add additional data to the current config.|
 | [getArray](#getarray) |Get the array specified by path.|
 | [getBool](#getbool) |Get the boolean value specified by path.|
@@ -30,23 +30,24 @@ Parent class:    **[\SKien\Config\AbstractConfig](./Class-AbstractConfig)*
 | [mergeWith](#mergewith) |Merge this instance with values from onather config.|
 | [setDateFormat](#setdateformat) |Set the format for date parameters.|
 | [setDateTimeFormat](#setdatetimeformat) |Set the format for datetime parameters.|
+| [setPathSeparator](#setpathseparator) |Set the separator character.|
 | [setValue](#setvalue) |Add new value to the config.|
 
 ## Methods
 
 ### __construct
-The array containing comnfiguartion data can directly be passed to the constructor.
+The array containing configuartion data can directly be passed to the constructor.
 
 ```php
 public ArrayConfig::__construct(array $aConfig = [])
 ```
-Addition data can be passed with the addValue() and addConfig() methods.
+Additional data can be passed with the `setValue()` and `addConfig()` methods.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `aConfig` | **array** |  |
+| `aConfig` | **array** | associative array |
 
 
 [[go to top]](#arrayconfig)
@@ -59,7 +60,7 @@ Add additional data to the current config.
 public ArrayConfig::addConfig(array $aConfig) : void
 
 ```
-<b>Note: This method uses the php array_merge() function! </b><br/>
+<b>Note: This method uses the php `array_merge()` function! </b><br/>
 If the additional data contains section(s) the current config at least
 contains, the complete section is overwritten! <br/>
 If you want to 'realy' merge two configurations, you have to use separate
@@ -69,7 +70,7 @@ instances and use the mergeWith() method!
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `aConfig` | **array** |  |
+| `aConfig` | **array** | associative array |
 
 
 [[go to top]](#arrayconfig)
@@ -82,14 +83,14 @@ Add new value to the config.
 public ArrayConfig::setValue(string $strName, mixed $value) : void
 
 ```
-
+Currently only values of highest level are supported.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strName` | **string** |  |
-| `value` | **mixed** |  |
+| `strName` | **string** | name of the value to set |
+| `value` | **mixed** | value to set |
 
 
 [[go to top]](#arrayconfig)
@@ -166,17 +167,19 @@ public AbstractConfig::getConfig() : array
 Get the date value specified by path.
 
 ```php
-public AbstractConfig::getDate(string $strPath, mixed $default) : int
+public AbstractConfig::getDate(string $strPath, int $default) : int
 
 ```
-
+If the config file contains an integer, it is seen as unix timestamp.
+If the config file contains the date as string, it is parsed with the internal
+date format set by `setDateFormat()` (default: 'Y-m-d')
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strPath` | **string** |  |
-| `default` | **mixed** | default value (unix timestamp, DateTime object or date string) |
+| `default` | **int** | default value (unix timestamp) |
 
 **Return Type:** *int*
 
@@ -192,7 +195,9 @@ Get the date and time value specified by path as unix timestamp.
 public AbstractConfig::getDateTime(string $strPath, int $default) : int
 
 ```
-
+If the config file contains an integer, it is seen as unix timestamp.
+If the config file contains the date-time as string, it is parsed with the internal
+date format set by `setDateTimeFormat()` (default: 'Y-m-d H:i')
 
 **Parameters:**
 
@@ -284,18 +289,24 @@ Get the value specified by path.
 public AbstractConfig::getValue(string $strPath, mixed $default = null) : mixed
 
 ```
-
+The path addresses a value within the configuration, which can be nested at
+any depth (depending on the file format).
+The individual levels are specified separated by a separator (default is '.').
+The separator can be changed with `setPathSeparator ()`.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `default` | **mixed** |  |
+| `strPath` | **string** | the path to the value. |
+| `default` | **mixed** | a default value that is returned if entry doesn't exist |
 
 **Return Type:** *mixed*
 
 
+
+**See Also:**
+- [\SKien\Config\setPathSeparator()](Class-setPathSeparator())
 
 [[go to top]](#arrayconfig)
 
@@ -365,6 +376,25 @@ In most cases, the same letters as for the date() can be used.
 
 **See Also:**
 - <a target="_blank" href="https://www.php.net/manual/en/datetime.createfromformat.php">https://www.php.net/manual/en/datetime.createfromformat.php</a> 
+
+[[go to top]](#arrayconfig)
+
+---
+### setPathSeparator
+Set the separator character.
+
+```php
+public AbstractConfig::setPathSeparator(string $strSeparator) : void
+
+```
+Default the '.' is used as separator.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strSeparator` | **string** |  |
+
 
 [[go to top]](#arrayconfig)
 

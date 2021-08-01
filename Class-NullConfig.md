@@ -6,6 +6,9 @@ Parent class:    **[\SKien\Config\AbstractConfig](./Class-AbstractConfig)*
 
 **Class for empty config.**
 
+This class implements  the <b>Null object Design Pattern</b>
+(https://designpatternsphp.readthedocs.io/en/latest/Behavioral/NullObject/README.html).
+
 All calls to getXXX() allways returns the passed default value.
 This class can be used as default instance for any module that uses
 an Configuration imlementing the ConfigInterface.
@@ -30,6 +33,7 @@ an Configuration imlementing the ConfigInterface.
 | [mergeWith](#mergewith) |Merge this instance with values from onather config.|
 | [setDateFormat](#setdateformat) |Set the format for date parameters.|
 | [setDateTimeFormat](#setdatetimeformat) |Set the format for datetime parameters.|
+| [setPathSeparator](#setpathseparator) |Set the separator character.|
 
 ## Methods
 
@@ -127,17 +131,19 @@ public AbstractConfig::getConfig() : array
 Get the date value specified by path.
 
 ```php
-public AbstractConfig::getDate(string $strPath, mixed $default) : int
+public AbstractConfig::getDate(string $strPath, int $default) : int
 
 ```
-
+If the config file contains an integer, it is seen as unix timestamp.
+If the config file contains the date as string, it is parsed with the internal
+date format set by `setDateFormat()` (default: 'Y-m-d')
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strPath` | **string** |  |
-| `default` | **mixed** | default value (unix timestamp, DateTime object or date string) |
+| `default` | **int** | default value (unix timestamp) |
 
 **Return Type:** *int*
 
@@ -153,7 +159,9 @@ Get the date and time value specified by path as unix timestamp.
 public AbstractConfig::getDateTime(string $strPath, int $default) : int
 
 ```
-
+If the config file contains an integer, it is seen as unix timestamp.
+If the config file contains the date-time as string, it is parsed with the internal
+date format set by `setDateTimeFormat()` (default: 'Y-m-d H:i')
 
 **Parameters:**
 
@@ -245,18 +253,24 @@ Get the value specified by path.
 public AbstractConfig::getValue(string $strPath, mixed $default = null) : mixed
 
 ```
-
+The path addresses a value within the configuration, which can be nested at
+any depth (depending on the file format).
+The individual levels are specified separated by a separator (default is '.').
+The separator can be changed with `setPathSeparator ()`.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `default` | **mixed** |  |
+| `strPath` | **string** | the path to the value. |
+| `default` | **mixed** | a default value that is returned if entry doesn't exist |
 
 **Return Type:** *mixed*
 
 
+
+**See Also:**
+- [\SKien\Config\setPathSeparator()](Class-setPathSeparator())
 
 [[go to top]](#nullconfig)
 
@@ -326,6 +340,25 @@ In most cases, the same letters as for the date() can be used.
 
 **See Also:**
 - <a target="_blank" href="https://www.php.net/manual/en/datetime.createfromformat.php">https://www.php.net/manual/en/datetime.createfromformat.php</a> 
+
+[[go to top]](#nullconfig)
+
+---
+### setPathSeparator
+Set the separator character.
+
+```php
+public AbstractConfig::setPathSeparator(string $strSeparator) : void
+
+```
+Default the '.' is used as separator.
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `strSeparator` | **string** |  |
+
 
 [[go to top]](#nullconfig)
 
