@@ -4,8 +4,15 @@ Parent class:    **[\SKien\Config\AbstractConfig](./Class-AbstractConfig)*
 
 ---
 
-**Class for config component getting data from JSON file.**
+### Class for config component getting data from JSON file.
 
+
+
+
+#### TODO
+todoitem1
+
+todoitem2
 
 
 
@@ -45,7 +52,7 @@ public JSONConfig::__construct(string $strConfigFile)
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strConfigFile` | **string** |  |
+| `strConfigFile` | **string**  |  |
 
 
 [[go to top]](#jsonconfig)
@@ -68,8 +75,8 @@ public AbstractConfig::getArray(string $strPath, array $aDefault = []) : array
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `aDefault` | **array** |  |
+| `strPath` | **string**  |  |
+| `aDefault` | **array**  |  |
 
 **Return Type:** *array*
 
@@ -91,8 +98,8 @@ public AbstractConfig::getBool(string $strPath, bool $bDefault = false) : bool
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `bDefault` | **bool** |  |
+| `strPath` | **string**  |  |
+| `bDefault` | **bool**  |  |
 
 **Return Type:** *bool*
 
@@ -133,8 +140,8 @@ date format set by `setDateFormat()` (default: 'Y-m-d')
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `default` | **int** | default value (unix timestamp) |
+| `strPath` | **string**  |  |
+| `default` | **int**  | default value (unix timestamp) |
 
 **Return Type:** *int*
 
@@ -158,8 +165,8 @@ date format set by `setDateTimeFormat()` (default: 'Y-m-d H:i')
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `default` | **int** | default value (unix timestamp) |
+| `strPath` | **string**  |  |
+| `default` | **int**  | default value (unix timestamp) |
 
 **Return Type:** *int*
 
@@ -181,8 +188,8 @@ public AbstractConfig::getFloat(string $strPath, float $fltDefault = 0.0) : floa
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `fltDefault` | **float** |  |
+| `strPath` | **string**  |  |
+| `fltDefault` | **float**  |  |
 
 **Return Type:** *float*
 
@@ -204,8 +211,8 @@ public AbstractConfig::getInt(string $strPath, int $iDefault) : int
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `iDefault` | **int** |  |
+| `strPath` | **string**  |  |
+| `iDefault` | **int**  |  |
 
 **Return Type:** *int*
 
@@ -227,8 +234,8 @@ public AbstractConfig::getString(string $strPath, string $strDefault = '') : str
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `strDefault` | **string** |  |
+| `strPath` | **string**  |  |
+| `strDefault` | **string**  |  |
 
 **Return Type:** *string*
 
@@ -253,8 +260,8 @@ The separator can be changed with `setPathSeparator ()`.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** | the path to the value. |
-| `default` | **mixed** | a default value that is returned if entry doesn't exist |
+| `strPath` | **string**  | the path to the value. |
+| `default` | **mixed**  | a default value that is returned if entry doesn't exist |
 
 **Return Type:** *mixed*
 
@@ -283,7 +290,7 @@ replaced with the value of the config we merge with. <br/>
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `oMerge` | **\SKien\Config\AbstractConfig** |  |
+| `oMerge` | **\SKien\Config\AbstractConfig**  |  |
 
 
 [[go to top]](#jsonconfig)
@@ -303,7 +310,7 @@ In most cases, the same letters as for the date() can be used.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strFormat` | **string** |  |
+| `strFormat` | **string**  |  |
 
 
 **See Also:**
@@ -326,7 +333,7 @@ In most cases, the same letters as for the date() can be used.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strFormat` | **string** |  |
+| `strFormat` | **string**  |  |
 
 
 **See Also:**
@@ -348,7 +355,7 @@ Default the '.' is used as separator.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strSeparator` | **string** |  |
+| `strSeparator` | **string**  |  |
 
 
 [[go to top]](#jsonconfig)

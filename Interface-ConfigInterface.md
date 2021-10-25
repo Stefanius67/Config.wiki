@@ -3,10 +3,12 @@ Full name:     **\SKien\Config\ConfigInterface**
 
 ---
 
-**Interface for config components.**
+### Interface for config components.
 
 
 
+
+#### TODO
 
 
 
@@ -39,8 +41,8 @@ public ConfigInterface::getArray(string $strPath, array $aDefault = []) : array
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `aDefault` | **array** |  |
+| `strPath` | **string**  |  |
+| `aDefault` | **array**  |  |
 
 **Return Type:** *array*
 
@@ -62,8 +64,8 @@ public ConfigInterface::getBool(string $strPath, bool $bDefault = false) : bool
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `bDefault` | **bool** |  |
+| `strPath` | **string**  |  |
+| `bDefault` | **bool**  |  |
 
 **Return Type:** *bool*
 
@@ -85,8 +87,8 @@ public ConfigInterface::getDate(string $strPath, int $default) : int
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `default` | **int** | default value (unix timestamp) |
+| `strPath` | **string**  |  |
+| `default` | **int**  | default value (unix timestamp) |
 
 **Return Type:** *int*
 
@@ -108,8 +110,8 @@ public ConfigInterface::getDateTime(string $strPath, int $default) : int
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `default` | **int** | default value (unix timestamp) |
+| `strPath` | **string**  |  |
+| `default` | **int**  | default value (unix timestamp) |
 
 **Return Type:** *int*
 
@@ -131,8 +133,8 @@ public ConfigInterface::getFloat(string $strPath, float $fltDefault = 0.0) : flo
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `fltDefault` | **float** |  |
+| `strPath` | **string**  |  |
+| `fltDefault` | **float**  |  |
 
 **Return Type:** *float*
 
@@ -154,8 +156,8 @@ public ConfigInterface::getInt(string $strPath, int $iDefault) : int
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `iDefault` | **int** |  |
+| `strPath` | **string**  |  |
+| `iDefault` | **int**  |  |
 
 **Return Type:** *int*
 
@@ -177,8 +179,8 @@ public ConfigInterface::getString(string $strPath, string $strDefault = '') : st
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `strDefault` | **string** |  |
+| `strPath` | **string**  |  |
+| `strDefault` | **string**  |  |
 
 **Return Type:** *string*
 
@@ -200,8 +202,8 @@ public ConfigInterface::getValue(string $strPath, mixed $default = null) : mixed
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strPath` | **string** |  |
-| `default` | **mixed** |  |
+| `strPath` | **string**  |  |
+| `default` | **mixed**  |  |
 
 **Return Type:** *mixed*
 
