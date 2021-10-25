@@ -285,7 +285,7 @@ In most cases, the same letters as for the date() can be used.
 
 
 **See Also:**
-- <a target="_blank" rel="noopener" href="https://www.php.net/manual/en/datetime.createfromformat.php">https://www.php.net/manual/en/datetime.createfromformat.php</a> 
+- <a target="_blank" href="https://www.php.net/manual/en/datetime.createfromformat.php">https://www.php.net/manual/en/datetime.createfromformat.php</a> 
 
 [[go to top]](#abstractconfig)
 
