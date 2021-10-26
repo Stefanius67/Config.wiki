@@ -8,7 +8,6 @@ Parent class:    **[\SKien\Config\AbstractConfig](./Class-AbstractConfig)*
 
 
 
-
 #### TODO
 
 
@@ -39,6 +38,8 @@ Parent class:    **[\SKien\Config\AbstractConfig](./Class-AbstractConfig)*
 
 ### __construct
 The array containing configuartion data can directly be passed to the constructor.
+#### TODO
+
 
 ```php
 public ArrayConfig::__construct(array $aConfig = [])
@@ -57,6 +58,8 @@ Additional data can be passed with the `setValue()` and `addConfig()` methods.
 ---
 ### addConfig
 Add additional data to the current config.
+#### TODO
+
 
 ```php
 public ArrayConfig::addConfig(array $aConfig) : void
@@ -80,6 +83,8 @@ instances and use the mergeWith() method!
 ---
 ### setValue
 Add new value to the config.
+#### TODO
+
 
 ```php
 public ArrayConfig::setValue(string $strName, mixed $value) : void
@@ -104,6 +109,8 @@ Currently only values of highest level are supported.
 
 ### getArray
 Get the array specified by path.
+#### TODO
+
 
 ```php
 public AbstractConfig::getArray(string $strPath, array $aDefault = []) : array
@@ -127,6 +134,8 @@ public AbstractConfig::getArray(string $strPath, array $aDefault = []) : array
 ---
 ### getBool
 Get the boolean value specified by path.
+#### TODO
+
 
 ```php
 public AbstractConfig::getBool(string $strPath, bool $bDefault = false) : bool
@@ -150,6 +159,8 @@ public AbstractConfig::getBool(string $strPath, bool $bDefault = false) : bool
 ---
 ### getConfig
 Returns the internal array.
+#### TODO
+
 
 ```php
 public AbstractConfig::getConfig() : array
@@ -167,6 +178,8 @@ public AbstractConfig::getConfig() : array
 ---
 ### getDate
 Get the date value specified by path.
+#### TODO
+
 
 ```php
 public AbstractConfig::getDate(string $strPath, int $default) : int
@@ -192,6 +205,8 @@ date as unix timestamp
 ---
 ### getDateTime
 Get the date and time value specified by path as unix timestamp.
+#### TODO
+
 
 ```php
 public AbstractConfig::getDateTime(string $strPath, int $default) : int
@@ -217,6 +232,8 @@ unix timestamp
 ---
 ### getFloat
 Get the float value specified by path.
+#### TODO
+
 
 ```php
 public AbstractConfig::getFloat(string $strPath, float $fltDefault = 0.0) : float
@@ -240,6 +257,8 @@ public AbstractConfig::getFloat(string $strPath, float $fltDefault = 0.0) : floa
 ---
 ### getInt
 Get the integer value specified by path.
+#### TODO
+
 
 ```php
 public AbstractConfig::getInt(string $strPath, int $iDefault) : int
@@ -263,6 +282,8 @@ public AbstractConfig::getInt(string $strPath, int $iDefault) : int
 ---
 ### getString
 Get the string value specified by path.
+#### TODO
+
 
 ```php
 public AbstractConfig::getString(string $strPath, string $strDefault = '') : string
@@ -286,6 +307,8 @@ public AbstractConfig::getString(string $strPath, string $strDefault = '') : str
 ---
 ### getValue
 Get the value specified by path.
+#### TODO
+
 
 ```php
 public AbstractConfig::getValue(string $strPath, mixed $default = null) : mixed
@@ -315,6 +338,8 @@ The separator can be changed with `setPathSeparator ()`.
 ---
 ### mergeWith
 Merge this instance with values from onather config.
+#### TODO
+
 
 ```php
 public AbstractConfig::mergeWith(\SKien\Config\AbstractConfig $oMerge) : void
@@ -338,6 +363,8 @@ replaced with the value of the config we merge with. <br/>
 ---
 ### setDateFormat
 Set the format for date parameters.
+#### TODO
+
 
 ```php
 public AbstractConfig::setDateFormat(string $strFormat) : void
@@ -361,6 +388,8 @@ In most cases, the same letters as for the date() can be used.
 ---
 ### setDateTimeFormat
 Set the format for datetime parameters.
+#### TODO
+
 
 ```php
 public AbstractConfig::setDateTimeFormat(string $strFormat) : void
@@ -384,6 +413,8 @@ In most cases, the same letters as for the date() can be used.
 ---
 ### setPathSeparator
 Set the separator character.
+#### TODO
+
 
 ```php
 public AbstractConfig::setPathSeparator(string $strSeparator) : void
