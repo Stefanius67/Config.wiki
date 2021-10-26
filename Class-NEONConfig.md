@@ -36,7 +36,7 @@ This class uses the Nette/Neon module
 
 ### __construct
 The constructor expects an valid filename/path to the NEON file.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -60,7 +60,7 @@ public NEONConfig::__construct(string $strConfigFile)
 
 ### getArray
 Get the array specified by path.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -85,7 +85,7 @@ public AbstractConfig::getArray(string $strPath, array $aDefault = []) : array
 ---
 ### getBool
 Get the boolean value specified by path.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -110,7 +110,7 @@ public AbstractConfig::getBool(string $strPath, bool $bDefault = false) : bool
 ---
 ### getConfig
 Returns the internal array.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -129,7 +129,7 @@ public AbstractConfig::getConfig() : array
 ---
 ### getDate
 Get the date value specified by path.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -156,7 +156,7 @@ date as unix timestamp
 ---
 ### getDateTime
 Get the date and time value specified by path as unix timestamp.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -183,7 +183,7 @@ unix timestamp
 ---
 ### getFloat
 Get the float value specified by path.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -208,7 +208,7 @@ public AbstractConfig::getFloat(string $strPath, float $fltDefault = 0.0) : floa
 ---
 ### getInt
 Get the integer value specified by path.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -233,7 +233,7 @@ public AbstractConfig::getInt(string $strPath, int $iDefault) : int
 ---
 ### getString
 Get the string value specified by path.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -258,7 +258,7 @@ public AbstractConfig::getString(string $strPath, string $strDefault = '') : str
 ---
 ### getValue
 Get the value specified by path.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -289,7 +289,7 @@ The separator can be changed with `setPathSeparator ()`.
 ---
 ### mergeWith
 Merge this instance with values from onather config.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -314,7 +314,7 @@ replaced with the value of the config we merge with. <br/>
 ---
 ### setDateFormat
 Set the format for date parameters.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -339,7 +339,7 @@ In most cases, the same letters as for the date() can be used.
 ---
 ### setDateTimeFormat
 Set the format for datetime parameters.
-#### TODO
+> **TODO:**
 
 
 ```php
@@ -364,7 +364,7 @@ In most cases, the same letters as for the date() can be used.
 ---
 ### setPathSeparator
 Set the separator character.
-#### TODO
+> **TODO:**
 
 
 ```php
