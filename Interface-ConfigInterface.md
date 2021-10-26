@@ -7,7 +7,6 @@ Full name:     **\SKien\Config\ConfigInterface**
 
 
 
-#### TODO
 
 
 
@@ -29,7 +28,6 @@ Full name:     **\SKien\Config\ConfigInterface**
 
 ### getArray
 Get the array specified by path.
-> **TODO:**
 
 
 ```php
@@ -54,7 +52,6 @@ public ConfigInterface::getArray(string $strPath, array $aDefault = []) : array
 ---
 ### getBool
 Get the boolean value specified by path.
-> **TODO:**
 
 
 ```php
@@ -79,7 +76,6 @@ public ConfigInterface::getBool(string $strPath, bool $bDefault = false) : bool
 ---
 ### getDate
 Get the date value specified by path as unix timestamp.
-> **TODO:**
 
 
 ```php
@@ -104,7 +100,6 @@ unix timestamp
 ---
 ### getDateTime
 Get the date and time value specified by path as unix timestamp.
-> **TODO:**
 
 
 ```php
@@ -129,7 +124,6 @@ unix timestamp
 ---
 ### getFloat
 Get the integer value specified by path.
-> **TODO:**
 
 
 ```php
@@ -154,7 +148,6 @@ public ConfigInterface::getFloat(string $strPath, float $fltDefault = 0.0) : flo
 ---
 ### getInt
 Get the integer value specified by path.
-> **TODO:**
 
 
 ```php
@@ -179,7 +172,6 @@ public ConfigInterface::getInt(string $strPath, int $iDefault) : int
 ---
 ### getString
 Get the string value specified by path.
-> **TODO:**
 
 
 ```php
@@ -204,7 +196,6 @@ public ConfigInterface::getString(string $strPath, string $strDefault = '') : st
 ---
 ### getValue
 Get the value specified by path.
-> **TODO:**
 
 
 ```php
