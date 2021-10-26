@@ -44,9 +44,7 @@ The constructor expects an valid filename/path to the JSON file.
 #### TODO
 > - constructor todoitem1
 multiline
-
 > - constructor todoitem2
-
 
 
 
