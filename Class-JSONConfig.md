@@ -8,10 +8,6 @@ Parent class:    **[\SKien\Config\AbstractConfig](./Class-AbstractConfig)*
 
 
 
-> **TODO:**
-> - class todoitem1
-> - class todoitem2
-
 
 
 
@@ -39,11 +35,6 @@ Parent class:    **[\SKien\Config\AbstractConfig](./Class-AbstractConfig)*
 
 ### __construct
 The constructor expects an valid filename/path to the JSON file.
-> **TODO:**
-> - constructor todoitem1
-multiline
-> - constructor todoitem2
-
 
 
 ```php
